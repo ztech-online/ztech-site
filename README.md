@@ -39,7 +39,7 @@ Served by GitHub Pages, from our production branch on GitHub: always our latest 
 
 ## How to contribute
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) first: our five rules.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) first: our six rules.
 
 1. Make a branch: `git switch -c feature/your-change`
 2. Commit your change and push the branch.
