@@ -1,0 +1,14 @@
+name: Check the website
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: git describe --tags
+      - run: bash scripts/check-links.sh
