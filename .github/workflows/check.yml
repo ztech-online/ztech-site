@@ -9,6 +9,7 @@ permissions:
 jobs:
   links:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
@@ -18,6 +19,7 @@ jobs:
 
   phone:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
       - run: if grep -L viewport *.html courses/*.html | grep .; then exit 1; fi
