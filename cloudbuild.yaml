@@ -1,3 +1,5 @@
 steps:
   - name: ubuntu
     args: [bash, scripts/check-links.sh]
+options:
+  logging: CLOUD_LOGGING_ONLY
