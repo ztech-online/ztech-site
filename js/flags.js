@@ -1,6 +1,6 @@
 // Feature flags. true = on for everyone. false = merged, but switched off.
 const flags = {
-  linuxPage: false,
+  linuxPage: true,
 };
 
 // A link whose flag is off becomes plain text.
