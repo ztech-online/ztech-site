@@ -21,7 +21,7 @@ dt {
   color: var(--brand);
 }
 button {
-  background: var(--brand);
+  background: var(--brand-dark);
 }
 input, select, textarea {
   display: block;
