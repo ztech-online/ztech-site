@@ -1,6 +1,7 @@
 name: Check the website
 on:
   pull_request:
+  merge_group:
 
 permissions:
   contents: read
@@ -10,5 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - run: git describe --tags
       - run: bash scripts/check-links.sh
