@@ -2,7 +2,7 @@
 
 ![Tech Zenigmatica logo](images/brand/ztech-logo.png)
 
-The website of **Tech Zenigmatica Online**: our courses, our blog, and how to reach us.
+The website of **Tech Zenigmatica Online**: our courses, our blog, and how to contact us.
 
 ## Run it
 
