@@ -1,0 +1,6 @@
+#!/bin/sh
+# No .env files in a commit: they hold our keys.
+if git diff --cached --name-only --diff-filter=d | grep '\.env$'; then
+  echo "pre-commit: that's a secrets file. Take it out: git rm --cached <file>"
+  exit 1
+fi

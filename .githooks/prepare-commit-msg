@@ -1,0 +1,6 @@
+#!/bin/sh
+# feature/1-course-links → "Issue: #1" at the end of the message.
+number=$(git branch --show-current | sed -n 's|.*/\([0-9][0-9]*\)-.*|\1|p')
+if [ -n "$number" ]; then
+  git interpret-trailers --in-place --trailer "Issue: #$number" "$1"
+fi
