@@ -20,6 +20,8 @@ https://ztech-online.github.io/ztech-site/
 
 Served by GitHub Pages, from the gh-pages branch.
 
+It updates about a minute after every push to gh-pages.
+
 ## Pages
 
 | Page | File |
