@@ -35,7 +35,7 @@ It updates about a minute after every push to gh-pages.
 
 ## Roadmap
 
-- [ ] A page for every course
+- [ ] A page for every course (issue #1)
 - [x] A blog
 - [x] A glossary of Git words
 
