@@ -8,6 +8,8 @@ The website of **Tech Zenigmatica Online**: our courses, our blog, and how to re
 
 Open `index.html` in your browser. No build step needed.
 
+Check every link: `bash scripts/check-links.sh`
+
 ## Get the code
 
 ```bash
