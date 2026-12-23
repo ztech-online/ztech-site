@@ -18,6 +18,8 @@ git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
 
 https://ztech-online.github.io/
 
+Served by GitHub Pages, from the gh-pages branch.
+
 ## Pages
 
 | Page | File |
