@@ -16,7 +16,7 @@ git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
 
 ## See it live
 
-https://ztech-online.github.io/
+https://ztech-online.github.io/ztech-site/
 
 Served by GitHub Pages, from the gh-pages branch.
 
