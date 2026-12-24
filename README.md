@@ -54,3 +54,8 @@ Can't push to this project? Fork it, push to your fork, and open the merge reque
 Write to us at hello@zenigmatica.tech, or open an issue on [our GitLab project](https://gitlab.tech-zenigmatica.com/ztech/ztech-site).
 
 Our courses: https://courses.tech-zenigmatica.com
+
+## After cloning
+Run this once, or our hooks stay off:
+
+    git config set core.hooksPath .githooks
