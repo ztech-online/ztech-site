@@ -1,13 +1,15 @@
+@import "../brand/colours.css";
+
 body {
   font-family: Arial, sans-serif;
   background: #0E0E0F;
   color: #F5F5F5;
 }
 a {
-  color: #FB923C;
+  color: var(--brand-light);
 }
 h1 {
-  color: #F97316;
+  color: var(--brand);
   position: sticky;
   top: 0;
 }
@@ -16,10 +18,10 @@ footer {
   font-size: 14px;
 }
 dt {
-  color: #F97316;
+  color: var(--brand);
 }
 button {
-  background: #F97316;
+  background: var(--brand-dark);
 }
 input, select, textarea {
   display: block;
