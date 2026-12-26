@@ -1,0 +1,6 @@
+#!/bin/sh
+# The first line says what the commit does: three words or more.
+if [ "$(head -n 1 "$1" | wc -w)" -lt 3 ]; then
+  echo 'commit-msg: say what it does, like "Add the Docker page".'
+  exit 1
+fi
