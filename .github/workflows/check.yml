@@ -15,3 +15,9 @@ jobs:
           fetch-depth: 0
       - run: git describe --tags
       - run: bash scripts/check-links.sh
+
+  phone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: if grep -L viewport *.html courses/*.html | grep .; then exit 1; fi
