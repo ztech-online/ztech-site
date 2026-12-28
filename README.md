@@ -43,6 +43,8 @@ Served by GitHub Pages, from the gh-pages branch.
 2. Commit your change and push the branch.
 3. Open a merge request on GitLab.
 
+Can't push to this project? Fork it, push to your fork, and open the merge request from there.
+
 ## Contact
 
 Write to us at hello@zenigmatica.tech, or open an issue on [our GitLab project](https://gitlab.tech-zenigmatica.com/ztech/ztech-site).
