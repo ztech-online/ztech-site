@@ -1,0 +1,4 @@
+# Who looks at what. The last line that matches wins.
+*            @ztech-online/web
+/.github/    @ztech-online/devops
+/scripts/    @ztech-online/devops
