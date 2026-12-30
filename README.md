@@ -18,7 +18,7 @@ git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
 
 https://ztech-online.github.io/ztech-site/
 
-Served by GitHub Pages, from the gh-pages branch.
+Served by GitHub Pages, from our production branch on GitHub: always our latest release.
 
 ## Pages
 
@@ -38,6 +38,8 @@ Served by GitHub Pages, from the gh-pages branch.
 - [x] A glossary of Git words
 
 ## How to contribute
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) first: our five rules.
 
 1. Make a branch: `git switch -c feature/your-change`
 2. Commit your change and push the branch.
